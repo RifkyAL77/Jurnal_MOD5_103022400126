@@ -12,3 +12,4 @@ D:\Modul5_103022400126\Modul5_103022400126\obj\Debug\net10.0\refint\Modul5_10302
 D:\Modul5_103022400126\Modul5_103022400126\obj\Debug\net10.0\Modul5_103022400126.pdb
 D:\Modul5_103022400126\Modul5_103022400126\obj\Debug\net10.0\Modul5_103022400126.genruntimeconfig.cache
 D:\Modul5_103022400126\Modul5_103022400126\obj\Debug\net10.0\ref\Modul5_103022400126.dll
+D:\Modul5_103022400126\Modul5_103022400126\obj\Debug\net10.0\Modul5_103022400126.sourcelink.json
