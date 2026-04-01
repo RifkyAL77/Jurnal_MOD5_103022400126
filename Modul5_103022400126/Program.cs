@@ -9,6 +9,11 @@ public class main
         
         Console.WriteLine(T1.DapatkanNilaiTerbesar(30, 20, 15));
         
+        SimpleDataBase<int> T2 = new SimpleDataBase<int> ();
+        T2.addNewData(12);
+        T2.addNewData(34);
+        T2.addNewData(56);
+        T2.printAllData ();
     }
 }
 
